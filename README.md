@@ -1,4 +1,4 @@
-# Learning Hub（原 90 Days English）
+# Learning Hub
 
 四学科学习管理 PWA：English、Python、C、FPGA。保留原仓库名 `90-days-english`，扩展为 12 周（84 天）学习计划。
 
