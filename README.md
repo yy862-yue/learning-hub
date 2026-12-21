@@ -1,24 +1,25 @@
-# 90 Days English
+# Learning Hub（原 90 Days English）
 
-一个面向 Android Chrome 的轻量 PWA：中级英语、每天约 30 分钟。
+四学科学习管理 PWA：English、Python、C、FPGA。保留原仓库名 `90-days-english`，扩展为 12 周（84 天）学习计划。
 
-## 文件
-- `index.html`：应用界面与功能
-- `manifest.json`：安装信息
-- `sw.js`：离线缓存
-- `icons/`：应用图标
+## 功能
+- 首页：每日 240 分钟安排、整体进度和学科进度。
+- 今日任务：英语45分钟、Python60分钟、C45分钟、FPGA90分钟，逐项打卡。
+- 12周计划：84天逐日任务、每周目标和验收成果。
+- 学科中心：四科阶段路线与完成统计。
+- 学习资料：按学科筛选、关键词搜索、添加自定义链接。
+- 学习记录：笔记、统计。
+- 数据管理：JSON 导出和恢复。
+- PWA：Service Worker 离线缓存，可在 Android Chrome 安装。
 
-## 免费部署到 GitHub Pages
-1. 登录 GitHub，创建一个新的 Public repository，例如 `90-days-english`。
-2. 将本文件夹内的所有文件和 `icons` 文件夹上传到仓库根目录（不要只上传 ZIP）。
-3. 打开仓库 Settings → Pages。
-4. 在 Build and deployment 中选择 Deploy from a branch；Branch 选 `main`，目录选 `/ (root)`，保存。
-5. 等待 GitHub Pages 发布，打开页面给出的 HTTPS 地址。
+## 部署
+将本目录中的文件和 `icons/` 文件夹内容上传到 GitHub 仓库根目录。GitHub 仓库 Settings → Pages → Deploy from a branch → `main` → `/(root)` → Save。等待发布完成后打开 GitHub Pages 地址。
 
-## Android Chrome 安装
-1. 用 Chrome 打开 GitHub Pages 的 HTTPS 地址。
-2. 点右上角 ⋮，选择“安装应用”或“添加到主屏幕”。
-3. 安装后可从桌面启动。首次联网打开一次，等待离线缓存完成，之后可离线访问。
+## 本地数据
+学习记录保存在当前浏览器的 localStorage。原版 `90days-english-v1` 中的词汇和阅读笔记会在首次启动时迁移到新版本；旧英语打卡保存在迁移快照中，不会伪装成新课程完成记录。定期导出 JSON 备份。
 
-## 数据说明
-打卡、词汇和笔记保存在当前浏览器的 localStorage。进入“数据备份”定期导出 JSON。换手机或清除网站数据前，先导出；新设备打开应用后导入 JSON。
+## 注意
+- 12周为84天课程。实际日期可在「12周计划」设置。
+- FPGA 的 XDC 时钟、IO 延迟和引脚约束必须按实际开发板型号、原理图和外设规格填写；当前未写死板卡参数。
+- 仿真波形检查与静态时序分析（STA）是不同验证手段，应结合使用。
+- 外部学习资料需要联网；离线缓存的是 App 本身。
